@@ -1,12 +1,9 @@
-# ==================================================
-# NIGERIAN MULTILINGUAL DICTIONARY
-# GROUP PROJECT - FIVE MEMBERS
+# =======================================
 # English to Nigerian Indigenous Languages
 # ==================================================
 
 
 # ==================================================
-# PERSON 1: DICTIONARY AND DATA MANAGEMENT
 # ==================================================
 
 dictionary = {
