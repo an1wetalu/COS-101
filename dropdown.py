@@ -255,3 +255,60 @@ def translate_word():
         fg="red"
     )
 
+
+
+
+translate_button = tk.Button(
+    window,
+    text="TRANSLATE",
+    command=translate_word,
+    font=("Arial", 11, "bold"),
+    bg="#17365D",
+    fg="white",
+    width=20,
+    pady=8,
+    cursor="hand2"
+)
+
+translate_button.pack(pady=20)
+
+result_label = tk.Label(
+    window,
+    text="Translation will appear here",
+    font=("Arial", 14, "bold"),
+    bg="#f0f4f8",
+    fg="#555555"
+)
+
+result_label.pack(pady=15)
+
+def show_words():
+
+    word_list = "AVAILABLE ENGLISH WORDS\n\n"
+
+    for index, word in enumerate(dictionary, start=1):
+        word_list += f"{index}. {word.title()}\n"
+
+    messagebox.showinfo(
+        "Dictionary Words",
+        word_list
+    )
+
+words_button = tk.Button(
+    window,
+    text="View All English Words",
+    command=show_words,
+    font=("Arial", 10),
+    width=25
+)
+
+words_button.pack(pady=5)
+
+window.mainloop()
+
+
+
+
+
+
+
